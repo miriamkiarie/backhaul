@@ -1,0 +1,6 @@
+-r requirements.in
+ipykernel
+matplotlib
+nbclient
+nbconvert
+nbformat

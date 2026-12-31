@@ -1,0 +1,18 @@
+# Every number here is an ASSUMPTION for simulation. Replace with real values before any real claim.
+circuity: 1.2            # road km / straight km
+max_pickup_km: 250
+patience_days: 2
+km_per_day: 500
+litres_loaded_per_km: 0.45
+litres_empty_per_km: 0.33
+revenue_per_loaded_km: 1.0
+seed: 20261216
+
+# ---- Real fleet data (Kampala faecal sludge trucks, 2015, CC BY 4.0) ----
+warehouse: data/warehouse/backhaul.duckdb
+city_circuity: 1.35       # city roads wind more than highways   [ASSUMPTION]
+max_city_kmh: 60          # faster than this between two stops is flagged as a GPS error
+plants:                   # where trucks discharge. (lat, lon)
+  Bugolobi: [0.318333, 32.6075]   # Wikipedia, Bugolobi Wastewater Treatment Plant
+  Lubigi: [0.3450, 32.5530]       # [VERIFY] approximate, Lubigi wetland plant; check on a map
+max_km_from_plant: 30     # jobs farther than this (straight line) from both plants are set aside as out of area

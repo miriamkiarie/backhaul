@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+pyyaml
+duckdb>=1.1
+streamlit>=1.50
+altair>=5
